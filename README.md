@@ -17,6 +17,9 @@ config-commands:
 clang-append:
   - -g
   - -O2
+# Additional DiffKemp build options to use when building the project
+build-options:
+  - --no-opt-override
 # The build target to use
 target: no_test
 # Project versions to analyze: all consecutive pairs of versions

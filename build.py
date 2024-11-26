@@ -96,6 +96,8 @@ def build_snapshot(verbose, diffkemp, config, tag, source_dir, build_dir, snapsh
         snapshot_dir,
         function_list_path,
     ]
+    if "build-options" in config:
+        build_command.extend(config["build-options"])
     if "clang-append" in config:
         build_command.extend(
             map(lambda opt: f"--clang-append={opt}", config["clang-append"])
